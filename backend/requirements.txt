@@ -1,0 +1,13 @@
+
+flask
+python-dotenv
+flask-sqlalchemy
+flask-cors
+psycopg2-binary
+Flask-JWT-Extended==4.4.4
+Flask-Limiter
+openpyxl
+alembic
+celery
+redis
+pytest
